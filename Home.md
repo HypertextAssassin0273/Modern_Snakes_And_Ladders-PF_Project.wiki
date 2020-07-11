@@ -1,6 +1,6 @@
-**Welcome to the ModernSnakesAndLadders-PF_PROJECT wiki!**
+**_Welcome to the ModernSnakesAndLadders-PF_PROJECT wiki!_**
 
-# WORKLOAD DISTRIBUTION (FUNCTIONAL WORKING)
+## WORKLOAD DISTRIBUTION (FUNCTIONAL WORKING)
 **main_constructor():**\
 Its main purpose is to make sure that the included functionalities aren't re-used whenever main function is called. Also, it initializes the file names which are used to save In-game variables & strings. Hence, keeping your file names updated even if you have to rename the files in application.\
 \
@@ -86,4 +86,4 @@ It basically loads the previous game (saved by user) even when the application i
 It reads the Guide Text from a previously saved data file in colorful display.
 
 
-**More to come soon...**
+**_More to come soon..._**
