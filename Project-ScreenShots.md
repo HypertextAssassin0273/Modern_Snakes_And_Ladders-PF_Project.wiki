@@ -1,1 +1,1 @@
-![](Images/flow_chart.png)
+![](flow_chart.png)
