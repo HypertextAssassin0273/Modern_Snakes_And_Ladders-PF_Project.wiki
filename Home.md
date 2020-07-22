@@ -3,7 +3,7 @@
 ## WORKLOAD DISTRIBUTION (FUNCTIONS)
 Following are the functions included in this project:
 1. [main_constructor()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main_constructor)
-2. [main()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
+2. [main()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main)
 3. [gotoxy(int x,int y)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
 4. [welcome_screen()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
 5. [cursor_pointer(int x,int y)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
