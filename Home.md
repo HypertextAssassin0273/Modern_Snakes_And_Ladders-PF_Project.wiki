@@ -4,32 +4,32 @@
 Following are the functions included in this project:
 1. [main_constructor()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main_constructor)
 2. [main()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main)
-3. [gotoxy(int x,int y)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-4. [welcome_screen()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-5. [cursor_pointer(int x,int y)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-6. [display_boxes()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-7. [show_main_menu()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-8. [show_dice_menu()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-9. [dice_settings()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-10. [random_dice()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-11. [manual_dice()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
+3. [gotoxy(int x,int y)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#gotoxyint-xint-y)
+4. [welcome_screen()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#welcome_screen)
+5. [cursor_pointer(int x,int y)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#cursor_pointerint-xint-y)
+6. [display_boxes()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#display_boxes)
+7. [show_main_menu()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#show_main_menu)
+8. [show_dice_menu()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#show_dice_menu)
+9. [dice_settings()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#dice_settings)
+10. [random_dice()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#random_dice)
+11. [manual_dice()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#manual_dice)
 12. [display_board(int board[][10])](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
 13. [show_stats(int turn_flag,int temp_cp,int temp_tc)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
 14. [locate_pointer_on_board(int temp_cp)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
 15. [estimated_func_time(int *const extra_time,int (*func)())](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-16. [show_winning_menu()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-17. [display_standard_time(int N)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-18. [main_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-19. [locate_menu_pointer()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-20. [new_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-21. [calc_slot_capacity()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-22. [rename_data_files()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-23. [delete_specific_slot()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-24. [hidden_settings()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
+16. [show_winning_menu()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#show_winning_menu)
+17. [display_standard_time(int N)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#display_standard_timeint-N)
+18. [main_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main_game)
+19. [locate_menu_pointer()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#locate_menu_pointer)
+20. [new_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#new_game)
+21. [calc_slot_capacity()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#calc_slot_capacity)
+22. [rename_data_files()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#rename_data_files)
+23. [delete_specific_slot()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#delete_specific_slot)
+24. [hidden_settings()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#hidden_settings)
 25. [password(char *const temp_password)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-26. [save_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-27. [load_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
-28. [guide()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
+26. [save_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#save_game)
+27. [load_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#load_game)
+28. [guide()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#guide)
 
 * 
 ### main_constructor():
@@ -40,7 +40,7 @@ This function contains the control of the whole game. User can switch to resume,
 It take coordinates (x,y) as parameters and point the cursor pointer on designated coordiantes on screen.
 ### welcome_screen():
 It shows a welcome screen, using loops & strings.
-### cursor_pointer(int x,int y):**
+### cursor_pointer(int x,int y):
 It points the user-made rotating cursor on designated position on screen w.r.t coordinates (x,y) which are taken as parameters.
 ### display_boxes():
 It prints boxes using loops for main-menu.
