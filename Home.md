@@ -26,7 +26,7 @@ Following are the functions included in this project:
 22. [rename_data_files()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#rename_data_files)
 23. [delete_specific_slot()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#delete_specific_slot)
 24. [hidden_settings()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#hidden_settings)
-25. [password(char *const temp_password)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#)
+25. [password(char *const temp_password)](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#passwordchar-const-temp_password)
 26. [save_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#save_game)
 27. [load_game()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#load_game)
 28. [guide()](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#guide)
