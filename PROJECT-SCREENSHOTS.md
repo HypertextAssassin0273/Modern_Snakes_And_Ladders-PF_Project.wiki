@@ -1,3 +1,11 @@
+1. [_**Welcome Screen**_]()
+2. [_**Main Menu**_]()
+3. [_**Dice Menu**_]()
+4. [_**Game Board & Player Stats Menu**_]()
+5. [_**Win Menu**_]()
+6. [_**Load Game Menu**_]()
+7. [_**Save Game Menu**_]()
+8. [_**Guide**_]()
 #
 ## **_WELCOME SCREEN_**
 ![welcome_screen](https://user-images.githubusercontent.com/66676402/88329102-e616a200-cd42-11ea-9223-b63647a9dc77.jpg)
