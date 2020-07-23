@@ -1,12 +1,12 @@
 Following are some screenshots taken from the project:
-1. [_**Welcome Screen**_]()
-2. [_**Main Menu**_]()
-3. [_**Dice Menu**_]()
-4. [_**Game Board & Player Stats Menu**_]()
-5. [_**Win Menu**_]()
-6. [_**Load Game Menu**_]()
-7. [_**Save Game Menu**_]()
-8. [_**Guide**_]()
+1. [_**Welcome Screen**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#welcome-screen)
+2. [_**Main Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#main-menu)
+3. [_**Dice Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#dice-menu)
+4. [_**Game Board & Player Stats Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#game-board--player-stats-menu)
+5. [_**Win Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#win-menu)
+6. [_**Load Game Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#load-game-menu)
+7. [_**Save Game Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#save-game-menu)
+8. [_**Guide**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#guide-menu)
 #
 ## **_WELCOME SCREEN_**
 ![welcome_screen](https://user-images.githubusercontent.com/66676402/88329102-e616a200-cd42-11ea-9223-b63647a9dc77.jpg)
