@@ -86,3 +86,4 @@ It saves the current game (only) while asking for password (twice for verificati
 It basically loads the previous game (saved by user) even when the application is refreshed, using filing-process. Moreover, it has a flexible menu for all previous saved games. Also, it makes sure that password and game-name do match, otherwise an error will be generated.
 ### guide():
 It reads the Guide Text from a previously saved data file in colorful display.
+#
