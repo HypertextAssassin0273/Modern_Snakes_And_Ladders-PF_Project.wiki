@@ -1,3 +1,4 @@
+Following are some screenshots taken from the project:
 1. [_**Welcome Screen**_]()
 2. [_**Main Menu**_]()
 3. [_**Dice Menu**_]()
