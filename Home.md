@@ -1,7 +1,7 @@
 **_Welcome to the Modern Snakes & Ladders (PF_PROJECT) wiki!_**
 ## <a href="https://www.codewithc.com/snakes-and-ladders-game-project-c/">Reference for Existing/Similar System</a>
 ## WORKLOAD DISTRIBUTION (FUNCTIONS)
-Following are the functions included in this project:
+Following are the (improved) functions included in this project:
 1. [_**main_constructor()**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main_constructor)
 2. [_**main()**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#main)
 3. [_**gotoxy(int x,int y)**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#gotoxyint-xint-y)
@@ -31,7 +31,7 @@ Following are the functions included in this project:
 27. [_**load_game()**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#load_game)
 28. [_**guide()**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki#guide)
 
-
+#
 
 ### main_constructor():
 Its main purpose is to make sure that the included functionalities aren't re-used whenever main function is called. Also, it initializes the file names which are used to save In-game variables & strings. Hence, keeping your file names updated even if you have to rename the files in application.
@@ -90,5 +90,5 @@ It basically loads the previous game (saved by user) even when the application i
 ### guide():
 It reads the Guide Text from a previously saved data file in colorful display.
 
-
+#
 **_More to come soon..._**
