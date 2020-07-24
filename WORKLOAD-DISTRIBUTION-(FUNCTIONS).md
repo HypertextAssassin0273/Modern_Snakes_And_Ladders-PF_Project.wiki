@@ -87,3 +87,5 @@ It basically loads the previous game (saved by user) even when the application i
 ### guide():
 It reads the Guide Text from a previously saved data file in colorful display.
 #
+**_GOTO:_** [**_HOME_**](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki)
+#
