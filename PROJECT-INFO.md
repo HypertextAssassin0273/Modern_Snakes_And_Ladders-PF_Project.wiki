@@ -1,9 +1,9 @@
 #
-### 1. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#1-basic-features">Basic Features</a>
-### 2. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#2-whats-new">What’s New?</a>
-### 3. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#3-fixed-in-game-issues">Fixed In-Game Issues</a>
-### 5. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#4-flowcontrol-of-game">Flow/Control of Game</a>
-### 6. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#5-hipo-chart">HIPO-Chart</a>
+### 1. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#basic-features">Basic Features</a>
+### 2. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#whats-new-improvements">What’s New?</a>
+### 3. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#fixed-in-game-issues">Fixed In-Game Issues</a>
+### 4. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#flowcontrol-of-game">Flow/Control of Game</a>
+### 5. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#hipo-chart">HIPO-Chart</a>
 
 #
 # Basic Features:
