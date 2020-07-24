@@ -36,3 +36,6 @@ Following are some screenshots taken from the project:
 #
 ## **_GUIDE MENU_**
 ![guide_menu](https://user-images.githubusercontent.com/66676402/88329383-4d345680-cd43-11ea-8990-4d2bd8c25164.jpg)
+#
+**_GOTO:_** [**_HOME_**](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki)
+#
