@@ -1,5 +1,5 @@
 #
-### 1. Basic Features
+### 1. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO">Basic Features</a>
 ### 2. What’s New?
 ### 3. Fixed In-Game Issues
 ### 4. Fixed In-Game Issues
