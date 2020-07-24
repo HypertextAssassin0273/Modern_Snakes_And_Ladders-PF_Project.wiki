@@ -1,5 +1,7 @@
 **_Welcome to the Modern Snakes & Ladders (PF_PROJECT) wiki!_**
 #
+### <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO">PROJECT SCREENSHOTS</a>
+#
 ### <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS">PROJECT SCREENSHOTS</a>
 #
 ### <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/WORKLOAD-DISTRIBUTION-(FUNCTIONS)">WORKLOAD DISTRIBUTION (FUNCTIONS)</a>
