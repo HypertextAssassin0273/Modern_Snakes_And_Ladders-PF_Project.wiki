@@ -6,7 +6,7 @@
 ### 6. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#5-hipo-chart">HIPO-Chart</a>
 
 #
-# Basic Features:-
+# Basic Features:
 - Multiplayer game to involve two players playing simultaneously.
 - Interactive Main-menu giving various options.
 - User-friendly Welcome screen.
@@ -33,7 +33,7 @@
 - Save Game Menu can now show the Available Slots.
 - Calculated Time will now be displayed in Standard Format.
 #
-# Fixed In-Game Issues:-
+# Fixed In-Game Issues:
 - [x] Restricted dice settings to encourage fair game-play with warning message & beep
 - [x] Restricted users from resuming/saving finished game 
 - [x] Restricted users from resuming/saving at start-up of application
@@ -43,10 +43,10 @@
 - [x] Load Game Menu will not open if its respective data files are not present
 - [x] Save Game Menu will not open if Available Slots are full
 #
-# Flow/Control of Game:-
+# Flow/Control of Game:
 ![flow_chart](https://user-images.githubusercontent.com/66676402/88355997-dbc6c900-cd7f-11ea-89f4-51bfe29051db.png)
 #
-# HIPO-Chart:-
+# HIPO-Chart:
 ![HIPO_chart](https://user-images.githubusercontent.com/66676402/88356008-e08b7d00-cd7f-11ea-9814-4d16efeb91f7.png)
 #
 
