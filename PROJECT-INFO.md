@@ -1,4 +1,12 @@
 #
+### 1. Basic Features
+### 2. What’s New?
+### 3. Fixed In-Game Issues
+### 4. Fixed In-Game Issues
+### 5. Flow/Control of Game
+### 6. HIPO-Chart
+
+#
 # Basic Features:-
 - Multiplayer game to involve two players playing simultaneously.
 - Interactive Main-menu giving various options.
@@ -36,10 +44,10 @@
 - [x] Load Game Menu will not open if its respective data files are not present
 - [x] Save Game Menu will not open if Available Slots are full
 #
-# Flow/Control of Game
+# Flow/Control of Game:-
 ![flow_chart](https://user-images.githubusercontent.com/66676402/88355997-dbc6c900-cd7f-11ea-89f4-51bfe29051db.png)
 #
-# HIPO-Chart
+# HIPO-Chart:-
 ![HIPO_chart](https://user-images.githubusercontent.com/66676402/88356008-e08b7d00-cd7f-11ea-9814-4d16efeb91f7.png)
 #
 
