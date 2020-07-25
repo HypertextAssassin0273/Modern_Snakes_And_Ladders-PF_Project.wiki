@@ -1,4 +1,4 @@
-#### **_Welcome to the Modern Snakes & Ladders (PF PROJECT) wiki!_**
+#### _Welcome to the Modern Snakes & Ladders (PF PROJECT) wiki!_
 
 ---
 
@@ -12,4 +12,4 @@
 
 ---
 
-**_More to come soon..._**
+#### _More to come soon..._
