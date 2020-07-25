@@ -1,4 +1,3 @@
-#
 ### 1. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#basic-features">Basic Features</a>
 ### 2. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#whats-new-improvements">What’s New?</a>
 ### 3. <a href="https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-INFO#fixed-in-game-issues">Fixed In-Game Issues</a>
