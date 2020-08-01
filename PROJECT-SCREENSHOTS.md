@@ -1,13 +1,13 @@
 Following are some screenshots taken from the project:
-1. [_**Welcome Screen**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#welcome-screen)
-2. [_**Main Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#main-menu)
-3. [_**Dice Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#dice-menu)
-4. [_**Game Board & Player Stats Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#game-board--player-stats-menu)
-5. [_**Win Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#win-menu)
-6. [_**Load Game Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#load-game-menu)
-7. [_**Save Game Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#save-game-menu)
-8. [_**Hidden Settings**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#hidden-settings)
-9. [_**Guide**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_PROJECT/wiki/PROJECT-SCREENSHOTS#guide-menu)
+1. [_**Welcome Screen**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#welcome-screen)
+2. [_**Main Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#main-menu)
+3. [_**Dice Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#dice-menu)
+4. [_**Game Board & Player Stats Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#game-board--player-stats-menu)
+5. [_**Win Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#win-menu)
+6. [_**Load Game Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#load-game-menu)
+7. [_**Save Game Menu**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#save-game-menu)
+8. [_**Hidden Settings**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#hidden-settings)
+9. [_**Guide**_](https://github.com/HypertextAssassin0273/ModernSnakesAndLadders-PF_Project/wiki/PROJECT-SCREENSHOTS#guide-menu)
 
 ---
 
